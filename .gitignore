@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets and build artifacts
+*.csv
+*.zip
+data/
+runs/
+.dist/
+
+# Trained model weight files (any project, any location)
+*.pt
+*.pth
+*.h5
+*.onnx
+*.weights
+
+# Excluded project folders (not part of this upload)
+Fianl/
+Internship Progress report/
+Emotion-detection-master - Copy/
+sugarcane-leaf-disease-detection-main - Copy - Copy/
+Chest X-Ray project.zip
+plants disease.zip
+Emotion-detection-master - Copy.zip
