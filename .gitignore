@@ -33,3 +33,5 @@ Emotion-detection-master - Copy.zip
 # Personal face photos (privacy)
 face_attendance/faces/
 face_attendance/registered_faces/
+
+.env
